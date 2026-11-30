@@ -46,6 +46,12 @@ I enjoy exploring vulnerabilities, understanding system weaknesses, and learning
 
 ### Additional Technologies
 <p align="left">
+  <a href="https://www.kali.org/tools/hydra/" target="_blank" rel="noreferrer">
+    <img src="https://www.kali.org/tools/hydra/images/hydra-logo.svg" alt="hydra" width="45" height="45" />
+  </a>
+  <a href="https://www.kali.org/tools/medusa/" target="_blank" rel="noreferrer">
+    <img src="https://www.kali.org/tools/medusa/images/medusa-logo.svg" alt="medusa" width="45" height="45" />
+  </a>
   <a href="https://www.kali.org/tools/sqlmap/" target="_blank" rel="noreferrer">
     <img src="https://www.kali.org/tools/sqlmap/images/sqlmap-logo.svg" alt="sqlmap" width="45" height="45" />
   </a>
